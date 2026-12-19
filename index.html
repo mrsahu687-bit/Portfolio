@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kamal Sahu — Computer Science Engineering Student</title>
+  <meta name="description" content="Kamal Sahu is a Computer Science Engineering student at Jaipur Engineering College, interested in software development, web technologies, and data science.">
+  <meta name="author" content="Kamal Sahu">
+  <meta name="theme-color" content="#F5F5F2">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kamal Sahu — Computer Science Engineering Student">
+  <meta property="og:description" content="Exploring technology, building ideas, and continuously evolving.">
+  <meta property="og:image" content="images/portrait.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111'/%3E%3Ctext x='32' y='44' font-size='36' text-anchor='middle' fill='%23F5F5F2' font-family='serif'%3EK%3C/text%3E%3C/svg%3E">
+
+  <!-- Fonts: serif (headings), sans (body), mono (small labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Hanken+Grotesk:wght@300;400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Loading transition: JS removes it after the page is ready -->
+  <div class="loader" data-loader aria-hidden="true">
+    <span class="loader__mark">Kamal Sahu</span>
+  </div>
+
+  <!-- Custom cursor: JS adds it on fine-pointer devices only -->
+  <div class="cursor" data-cursor aria-hidden="true"></div>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="site-header" data-header>
+    <a class="site-header__brand" href="#home" aria-label="Kamal Sahu, back to top">Kamal Sahu</a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="nav-toggle__label">Menu</span>
+      <span class="nav-toggle__icon" aria-hidden="true"></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary" data-nav>
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="#home" data-nav-link>Home</a></li>
+        <li><a class="site-nav__link" href="#about" data-nav-link>About</a></li>
+        <li><a class="site-nav__link" href="#skills" data-nav-link>Skills</a></li>
+        <li><a class="site-nav__link" href="#projects" data-nav-link>Projects</a></li>
+        <li><a class="site-nav__link" href="#education" data-nav-link>Education</a></li>
+        <li><a class="site-nav__link" href="#contact" data-nav-link>Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HOME ============ -->
+    <section class="hero section" id="home" aria-labelledby="hero-title" data-theme="light">
+      <figure class="hero__media" data-parallax="0.08">
+        <picture>
+          <source type="image/webp" sizes="(min-width: 860px) 56vw, 100vw"
+                  srcset="images/portrait-800.webp 800w, images/portrait.webp 1526w">
+          <img
+            class="hero__image"
+            src="images/portrait.jpg"
+            srcset="images/portrait-800.jpg 800w, images/portrait.jpg 1526w"
+            sizes="(min-width: 860px) 56vw, 100vw"
+            width="1526" height="1918"
+            alt="Black and white portrait of Kamal Sahu, looking to the side against a plain wall"
+            fetchpriority="high"
+            decoding="async">
+        </picture>
+      </figure>
+
+      <div class="hero__content">
+        <h1 class="hero__title" id="hero-title" aria-label="Kamal Sahu">
+          <span class="line" data-reveal-line><span class="line__inner">Kamal</span></span>
+          <span class="line" data-reveal-line><span class="line__inner">Sahu</span></span>
+        </h1>
+
+        <p class="hero__tagline" data-reveal>Exploring technology, building ideas, and continuously evolving.</p>
+
+        <p class="hero__description" data-reveal>
+          I'm a Computer Science Engineering student interested in software development, web technologies, and data science. I enjoy learning how things work and transforming ideas into meaningful digital experiences.
+        </p>
+
+        <p class="hero__role label" data-reveal>Computer Science Engineering Student · Aspiring Software Developer · Web Technology Enthusiast</p>
+      </div>
+
+      <p class="hero__location label" data-reveal>Based in Jaipur, India</p>
+
+      <a class="hero__scroll" href="#about" data-reveal>
+        <span class="hero__scroll-text">Scroll to explore</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ============ ABOUT (includes Career Objective) ============ -->
+    <section class="about section" id="about" aria-labelledby="about-title" data-theme="light">
+      <div class="section__inner">
+        <header class="section__head">
+          <h2 class="section__title" id="about-title" data-reveal-line>About Me</h2>
+        </header>
+
+        <div class="about__body">
+          <div class="about__text prose" data-reveal>
+            <p>I'm Kamal Sahu, currently pursuing Computer Science Engineering at Jaipur Engineering College. I'm interested in technology, programming, and the endless possibilities of building things on the internet.</p>
+            <p>I enjoy exploring new concepts, understanding how technology works, and continuously challenging myself to learn new skills.</p>
+            <p>My current journey revolves around strengthening my programming fundamentals, exploring web development, and gradually moving deeper into data science.</p>
+          </div>
+
+          <dl class="about__facts" data-reveal>
+            <div class="about__fact">
+              <dt class="label">Studying</dt>
+              <dd>Computer Science Engineering</dd>
+            </div>
+            <div class="about__fact">
+              <dt class="label">At</dt>
+              <dd>Jaipur Engineering College</dd>
+            </div>
+            <div class="about__fact">
+              <dt class="label">Location</dt>
+              <dd>Kukas, Jaipur, Rajasthan, India</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="objective" aria-labelledby="objective-title">
+          <h3 class="objective__title label" id="objective-title">Career Objective</h3>
+          <p class="objective__text" data-reveal>An aspiring Computer Science Engineer with a strong interest in software development, web technologies, and data science. Passionate about exploring emerging technologies, developing practical solutions, and continuously expanding technical knowledge. Seeking opportunities to apply problem-solving abilities, strengthen engineering fundamentals, and contribute to meaningful projects while growing into a versatile technology professional.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS (dark section) ============ -->
+    <section class="skills section" id="skills" aria-labelledby="skills-title" data-theme="dark">
+      <div class="section__inner">
+        <header class="section__head">
+          <h2 class="section__title" id="skills-title" data-reveal-line>Technical Skills</h2>
+        </header>
+
+        <div class="skills__groups">
+          <div class="skills__group skills__group--current" data-reveal>
+            <h3 class="skills__heading label">Current skills</h3>
+            <ul class="skills__list">
+              <li class="skills__item">Python</li>
+              <li class="skills__item">HTML</li>
+              <li class="skills__item">CSS</li>
+              <li class="skills__item">JavaScript</li>
+              <li class="skills__item">Web Designing</li>
+            </ul>
+          </div>
+
+          <div class="skills__group skills__group--learning" data-reveal>
+            <h3 class="skills__heading label">Currently learning</h3>
+            <ul class="skills__list">
+              <li class="skills__item">Data Science</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="projects section" id="projects" aria-labelledby="projects-title" data-theme="light">
+      <div class="section__inner">
+        <header class="section__head">
+          <h2 class="section__title" id="projects-title" data-reveal-line>Selected Projects</h2>
+        </header>
+
+        <!-- Shown while the list below is empty. Delete this block once the first project is added. -->
+        <div class="projects__empty" data-projects-empty data-reveal>
+          <p class="projects__empty-title">Coming soon</p>
+          <p class="projects__empty-text">Projects will appear here as I build them.</p>
+        </div>
+
+        <!-- Add projects as <li class="project"> using the template below. -->
+        <ul class="projects__list" data-projects-list>
+          <!--
+          PROJECT TEMPLATE: copy, paste inside the <ul> above, and edit.
+          <li class="project" data-reveal>
+            <figure class="project__media">
+              <img class="project__image" src="images/projects/PROJECT-NAME.jpg" width="1200" height="750" alt="Screenshot of PROJECT NAME" loading="lazy" decoding="async">
+            </figure>
+            <div class="project__body">
+              <h3 class="project__title">Project title</h3>
+              <p class="project__description">One or two sentences about what it is and what it does.</p>
+              <ul class="project__tech label" aria-label="Technologies used">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+              </ul>
+              <p class="project__links">
+                <a class="project__link" href="https://github.com/USERNAME/REPO" target="_blank" rel="noopener noreferrer">GitHub repository</a>
+                <a class="project__link" href="https://LIVE-DEMO-URL" target="_blank" rel="noopener noreferrer">Live demo</a>
+              </p>
+            </div>
+          </li>
+          -->
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section class="education section" id="education" aria-labelledby="education-title" data-theme="light">
+      <div class="section__inner">
+        <header class="section__head">
+          <h2 class="section__title" id="education-title" data-reveal-line>Education</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="timeline__item" data-reveal>
+            <p class="timeline__status label">Currently pursuing</p>
+            <div class="timeline__content">
+              <h3 class="timeline__degree">Bachelor of Technology (B.Tech)</h3>
+              <p class="timeline__field">Computer Science Engineering</p>
+              <p class="timeline__school">Jaipur Engineering College</p>
+              <p class="timeline__place">Kukas, Jaipur, Rajasthan, India</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT (dark section) ============ -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title" data-theme="dark">
+      <div class="section__inner">
+        <header class="section__head">
+          <h2 class="section__title" id="contact-title" data-reveal-line>Contact</h2>
+          <p class="section__lead" data-reveal>For questions, ideas, or opportunities, write to me.</p>
+        </header>
+
+        <div class="contact__layout">
+          <ul class="contact__details" data-reveal>
+            <li class="contact__item">
+              <span class="contact__label label">Email</span>
+              <a class="contact__link" href="mailto:kamalsahu2687@gmail.com">kamalsahu2687@gmail.com</a>
+            </li>
+            <li class="contact__item">
+              <span class="contact__label label">Location</span>
+              <span class="contact__value">Kukas, Jaipur, Rajasthan, India</span>
+            </li>
+            <!-- PRIVACY: the mobile number is hidden by default. Remove the `hidden` attribute to show it publicly. -->
+            <li class="contact__item contact__item--phone" hidden>
+              <span class="contact__label label">Mobile</span>
+              <a class="contact__link" href="tel:+917357662687">+91 73576 62687</a>
+            </li>
+            <!-- Replace YOUR-USERNAME / YOUR-PROFILE, then delete data-placeholder from each link. -->
+            <li class="contact__item">
+              <span class="contact__label label">GitHub</span>
+              <a class="contact__link" href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener noreferrer" data-placeholder>github.com/YOUR-USERNAME</a>
+            </li>
+            <li class="contact__item">
+              <span class="contact__label label">LinkedIn</span>
+              <a class="contact__link" href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank" rel="noopener noreferrer" data-placeholder>linkedin.com/in/YOUR-PROFILE</a>
+            </li>
+          </ul>
+
+          <!-- Form posts to Formspree. Replace YOUR_FORM_ID with the real ID (see HANDOFF.md). -->
+          <form class="form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate data-form data-reveal>
+            <div class="form__field">
+              <label class="form__label" for="name">Name</label>
+              <input class="form__input" id="name" name="name" type="text" autocomplete="name" required aria-describedby="name-error">
+              <p class="form__error" id="name-error" data-error-for="name" role="alert"></p>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="email">Email</label>
+              <input class="form__input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-error">
+              <p class="form__error" id="email-error" data-error-for="email" role="alert"></p>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="subject">Subject</label>
+              <input class="form__input" id="subject" name="subject" type="text" required aria-describedby="subject-error">
+              <p class="form__error" id="subject-error" data-error-for="subject" role="alert"></p>
+            </div>
+
+            <div class="form__field">
+              <label class="form__label" for="message">Message</label>
+              <textarea class="form__input form__input--textarea" id="message" name="message" rows="5" required aria-describedby="message-error"></textarea>
+              <p class="form__error" id="message-error" data-error-for="message" role="alert"></p>
+            </div>
+
+            <!-- Honeypot: hidden from people, catches bots. Keep it empty. -->
+            <div class="form__trap" aria-hidden="true">
+              <label for="company">Leave this field empty</label>
+              <input id="company" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            </div>
+
+            <button class="form__submit" type="submit" data-submit>
+              <span class="form__submit-text">Send message</span>
+            </button>
+
+            <p class="form__status" data-status role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text label">© <span data-year>2026</span> Kamal Sahu</p>
+    <a class="site-footer__top label" href="#home">Back to top</a>
+  </footer>
+
+  <noscript>
+    <style>
+      .loader { display: none !important; }
+      [data-reveal], [data-reveal-line] .line__inner { opacity: 1 !important; transform: none !important; }
+    </style>
+  </noscript>
+</body>
+</html>
